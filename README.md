@@ -1,2 +1,1 @@
-# NumberPattern
-Using python to code basic patterns to strengthen my logic.
+Welcome to my Number Pattern Programs Using Python repository! This repository contains different number pattern programs implemented using Python to improve programming logic, understand nested loops, and develop problem-solving skills.
